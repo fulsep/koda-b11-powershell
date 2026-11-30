@@ -1,7 +1,20 @@
 cd Documents
+
+
 mkdir Music
+
+
 ...
+
+
 ...
+
+
 ...
+
+
 ..
+
+
 ...
+
